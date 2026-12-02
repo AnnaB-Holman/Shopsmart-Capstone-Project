@@ -1,6 +1,18 @@
 # Shopsmart-Capstone-Project
 An analysis of Q4 marketing campaign using Google Sheets, sales performance using SQL, forecasting future revenue using Python machine learning, and building a dashboard in Power BI
 
+## Campaign Performance Analysis
+
+
+|  KPI  |  Value  | 
+| :---: | :---: | 
+| Total Sales | $ 1,020,355.88 |
+| Total Profit |  $ 463,394.38 |
+| Total Orders | 2,684 |
+| Average Order Value | $ 380.16 |
+| Total Quantity Sold | 5,161 |
+| Profit Margin |  $ 0.45 |
+
 The average customer spending is $1,520.44, while THE MAE is 988.19, which is 65% of how much the average customer spends. MSE is also quite high, at 1,717,404.37, which indicates that the model makes large mistakes. Both of these evaluation metrics indicate that the model is not suitable for business use, as it has a wide margin of error in predicting customer spending. I would recommend that more variable columns, such as device and customer_segment, be used to train the model to test if it becomes more reliable.
 
 **Expected total revenue over the next 12 months:**  
