@@ -1,5 +1,5 @@
 # Shopsmart-Capstone-Project
-An analysis of Q4 marketing campaign performance using Google Sheets, 2024 and 2025 sales performance using SQL, machine learning using Python, and building a dashboard with customer cohort analysis and revenue forecasting in Power BI.
+An analysis of the 2025 Q4 marketing campaign performance using Google Sheets, 2024 and 2025 sales performance using SQL, machine learning using Python, and building a dashboard with customer cohort analysis and revenue forecasting in Power BI.
 
 ## Campaign Performance Analysis
 The Affiliate marketing channel generated over 50% more sales than Influencer, the second largest channel. C024 generated the highest sales with 1,350 sales, as compared to C023 with only 815, which is an increase of over 60%. The sales were highest for December, with a 58% increase from November. I recommend conducting analysis on why the Affiliate marketing channel had higher sales compared to the other marketing channels, and also I would recommend that the efforts used to market using the Affiliate marketing channel be continued and potentially increased in the next quarter.				
