@@ -18,3 +18,6 @@ Completed orders make up 90% of all orders, while cancelled orders make up aroun
 
 ## Machine Learning
 The average customer spending is $1,520.44. The Mean Absolute Error is 988.19, which is 65% of how much the average customer spends, and Mean Squared Error is also quite high, at 1,717,404.37, which indicates that the model makes large mistakes. Both of these evaluation metrics indicate that the model is not suitable for business use, as it has a wide margin of error in predicting customer spending. I would recommend that more variable columns, such as device and customer_segment, be used to train the model to test if it becomes more reliable.
+
+## Future Revenue Forecast
+The expected subscription revenue is $522,078.56 by December 2026, which is a 2% decrease from December 2025. The revenue shows strong signs of seasonality, where sales slowly rise in the first half of the year, increasing at the beginning of summer and decreasing in the fall, with a large increase during the holiday season.
